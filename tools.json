@@ -63,7 +63,7 @@
   },
   {
     "name": "UserSearch",
-    "url": "https://usersearch.org/index.php",
+    "url": "https://usersearch.com/",
     "category": "Username",
     "price": "Freemium",
     "description": "Searches a username across social and dating sites"
@@ -1656,5 +1656,48 @@
     "description": "Maps 136,000+ reported Flock and ALPR camera locations by city and state",
     "note": "Community reported, includes a route checker",
     "added": "2026-11-13"
+  },
+  {
+    "name": "Planet AI",
+    "url": "https://ai.planet.com/",
+    "category": "Geolocation",
+    "price": "Free",
+    "description": "Searches ten years of Planet satellite imagery with plain-language questions",
+    "note": "Free account required, free for now",
+    "added": "2026-11-23"
+  },
+  {
+    "name": "TracePoint",
+    "url": "https://kluter.github.io/TracePoint/",
+    "category": "Geolocation",
+    "price": "Free",
+    "description": "Pinpoints where a photo was taken by drawing bearing lines to known landmarks",
+    "note": "Runs in your browser, photos are not uploaded",
+    "added": "2026-11-23"
+  },
+  {
+    "name": "DOPPLERGEIST",
+    "url": "https://github.com/1337isnot1337/DOPPLERGEIST",
+    "category": "Geolocation",
+    "price": "Free",
+    "description": "Estimates where an audio clip was recorded from passing aircraft sounds and flight history",
+    "note": "Command line, needs Python",
+    "added": "2026-11-23"
+  },
+  {
+    "name": "Web-Check",
+    "url": "https://web-check.xyz/",
+    "category": "Domain & Website",
+    "price": "Free",
+    "description": "Runs DNS, SSL, header, tech stack and security checks on a website in one report",
+    "added": "2026-11-23"
+  },
+  {
+    "name": "MW Geofind",
+    "url": "https://mattw.io/youtube-geofind/",
+    "category": "Social Media",
+    "price": "Free",
+    "description": "Finds geotagged YouTube videos by location, topic or channel",
+    "added": "2026-11-23"
   }
 ]

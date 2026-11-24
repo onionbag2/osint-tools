@@ -1,10 +1,10 @@
 # OSINT Tools: a link-checked directory
 
-A hand-maintained list of 210 open-source intelligence (OSINT) tools, sorted by task and labelled by price. Every link is checked by hand.
+A hand-maintained list of 215 open-source intelligence (OSINT) tools, sorted by task and labelled by price. Every link is checked by hand.
 
 **Searchable version, with "start with what you have" filters:** https://osintresourcecenter.com
 
-Last reviewed: 2026-11-13
+Last reviewed: 2026-11-23
 
 ## How this list is maintained
 
@@ -23,13 +23,13 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 - [Username](#username) (7)
 - [Email](#email) (9)
 - [Phone](#phone) (9)
-- [Social Media](#social-media) (12)
+- [Social Media](#social-media) (13)
 - [Search Engines](#search-engines) (13)
-- [Domain & Website](#domain--website) (16)
+- [Domain & Website](#domain--website) (17)
 - [Network & IP](#network--ip) (14)
 - [Business](#business) (14)
 - [Images & Video](#images--video) (9)
-- [Geolocation](#geolocation) (20)
+- [Geolocation](#geolocation) (23)
 - [Transport](#transport) (8)
 - [Crypto](#crypto) (7)
 - [Breaches & Leaks](#breaches--leaks) (10)
@@ -63,7 +63,7 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 - [Namechk](https://namechk.com/) - Shows where a username is taken on social sites and domains. `Free`
 - [Sherlock](https://github.com/sherlock-project/sherlock) - Finds social profiles from a username. `Free` _Command line, needs Python._
 - [Social Analyzer](https://github.com/qeeqbox/social-analyzer) - Checks a username across hundreds of sites. `Free` _Command line or web app._
-- [UserSearch](https://usersearch.org/index.php) - Searches a username across social and dating sites. `Freemium`
+- [UserSearch](https://usersearch.com/) - Searches a username across social and dating sites. `Freemium`
 - [WhatsMyName Web](https://whatsmyname.app/) - Checks a username across hundreds of sites in the browser. `Free`
 
 ## Email
@@ -95,6 +95,7 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 - [Arctic Shift](https://arctic-shift.photon-reddit.com/) - Searches archived Reddit posts and comments, including deleted ones. `Free`
 - [Followerwonk](https://followerwonk.com/) - Searches X bios and compares followers. `Freemium`
 - [Hootsuite Listening](https://www.hootsuite.com/platform/listening) - Monitors brand and keyword mentions over time. `Paid`
+- [MW Geofind](https://mattw.io/youtube-geofind/) - Finds geotagged YouTube videos by location, topic or channel. `Free`
 - [Opsis OSINT](https://useopsis.com/) - Collects and analyzes public social media data. `Freemium`
 - [Social Blade](https://socialblade.com/) - Tracks follower and view history for accounts. `Freemium`
 - [Social Searcher](https://www.social-searcher.com/) - Searches mentions across social networks. `Freemium`
@@ -138,6 +139,7 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 - [ViewDNS.info](https://viewdns.info/) - Runs reverse IP, reverse WHOIS and DNS history lookups. `Freemium`
 - [VirusTotal](https://www.virustotal.com/) - Scans files, URLs and domains and shows relations. `Freemium`
 - [Wayback Machine](https://web.archive.org/) - Shows how a website looked on past dates. `Free`
+- [Web-Check](https://web-check.xyz/) - Runs DNS, SSL, header, tech stack and security checks on a website in one report. `Free`
 - [Webrobots InstantData](https://webrobots.io/instantdata/) - Scrapes page data into tables from the browser. `Free` _Browser extension._
 
 ## Network & IP
@@ -190,6 +192,7 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 
 - [Bing Maps](https://www.bing.com/maps) - Shows aerial and bird's eye imagery. `Free`
 - [Copernicus Browser](https://browser.dataspace.copernicus.eu/) - Browses recent Sentinel satellite imagery by date. `Free` _Free account for downloads._
+- [DOPPLERGEIST](https://github.com/1337isnot1337/DOPPLERGEIST) - Estimates where an audio clip was recorded from passing aircraft sounds and flight history. `Free` _Command line, needs Python._
 - [GeoNames](https://www.geonames.org/) - Searches 11M+ place names and coordinates. `Free`
 - [GeoSpy (Raven)](https://geospy.ai/) - Predicts where a photo was taken with AI. `Paid` _Now sold as Raven by Graylark._
 - [Google Earth](https://earth.google.com/web/) - Views satellite imagery and 3D terrain. `Free`
@@ -203,7 +206,9 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 - [OpenStreetMap](https://www.openstreetmap.org/) - Browses open, community edited maps. `Free`
 - [Overpass Turbo](https://overpass-turbo.eu/) - Queries OpenStreetMap for features that match a scene. `Free`
 - [PeakVisor](https://peakvisor.com/) - Identifies mountains on a skyline for photo matching. `Freemium`
+- [Planet AI](https://ai.planet.com/) - Searches ten years of Planet satellite imagery with plain-language questions. `Free` _Free account required, free for now._
 - [SunCalc](https://www.suncalc.org/) - Shows sun position and shadows for any place and time. `Free`
+- [TracePoint](https://kluter.github.io/TracePoint/) - Pinpoints where a photo was taken by drawing bearing lines to known landmarks. `Free` _Runs in your browser, photos are not uploaded._
 - [Wikimapia](https://wikimapia.org/) - Shows user labelled buildings and places. `Free`
 - [Windy Webcams](https://www.windy.com/-Webcams/webcams) - Maps live weather and scenic webcams. `Free`
 - [Worldcam.io](https://worldcam.io/) - Shows 199,000+ public webcams on a 3D globe. `Freemium` _Free viewing is time limited._
