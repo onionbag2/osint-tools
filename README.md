@@ -1,10 +1,10 @@
 # OSINT Tools: a link-checked directory
 
-A hand-maintained list of 215 open-source intelligence (OSINT) tools, sorted by task and labelled by price. Every link is checked by hand.
+A hand-maintained list of 218 open-source intelligence (OSINT) tools, sorted by task and labelled by price. Every link is checked by hand.
 
 **Searchable version, with "start with what you have" filters:** https://osintresourcecenter.com
 
-Last reviewed: 2026-11-23
+Last reviewed: 2026-12-07
 
 ## How this list is maintained
 
@@ -23,20 +23,20 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 - [Username](#username) (7)
 - [Email](#email) (9)
 - [Phone](#phone) (9)
-- [Social Media](#social-media) (13)
+- [Social Media](#social-media) (14)
 - [Search Engines](#search-engines) (13)
 - [Domain & Website](#domain--website) (17)
 - [Network & IP](#network--ip) (14)
 - [Business](#business) (14)
 - [Images & Video](#images--video) (9)
-- [Geolocation](#geolocation) (23)
+- [Geolocation](#geolocation) (24)
 - [Transport](#transport) (8)
 - [Crypto](#crypto) (7)
 - [Breaches & Leaks](#breaches--leaks) (10)
 - [Dark Web](#dark-web) (7)
 - [Surveillance](#surveillance) (6)
 - [Frameworks](#frameworks) (11)
-- [Sock Puppets](#sock-puppets) (9)
+- [Sock Puppets](#sock-puppets) (10)
 - [Learning & Community](#learning--community) (15)
 
 ## People Search
@@ -100,6 +100,7 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 - [Social Blade](https://socialblade.com/) - Tracks follower and view history for accounts. `Freemium`
 - [Social Searcher](https://www.social-searcher.com/) - Searches mentions across social networks. `Freemium`
 - [TGStat](https://tgstat.com/) - Searches and ranks Telegram channels and posts. `Freemium`
+- [THINKPOL](https://think-pol.com/) - Searches Reddit, forum and community posts, including deleted ones. `Freemium` _Free account gets 10 credits a month._
 - [Thread Reader](https://threadreaderapp.com/) - Unrolls X threads into one readable page. `Free`
 - [Tinfoleak](https://tinfoleak.com/) - Profiles an X (Twitter) account's activity. `Free`
 - [Who Posted What?](https://whopostedwhat.com/) - Searches Facebook posts by keyword and date. `Free`
@@ -207,6 +208,7 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 - [Overpass Turbo](https://overpass-turbo.eu/) - Queries OpenStreetMap for features that match a scene. `Free`
 - [PeakVisor](https://peakvisor.com/) - Identifies mountains on a skyline for photo matching. `Freemium`
 - [Planet AI](https://ai.planet.com/) - Searches ten years of Planet satellite imagery with plain-language questions. `Free` _Free account required, free for now._
+- [ShadowFinder](https://github.com/bellingcat/ShadowFinder) - Maps where a photo could have been taken from the length of a shadow. `Free` _Runs in Google Colab or Python._
 - [SunCalc](https://www.suncalc.org/) - Shows sun position and shadows for any place and time. `Free`
 - [TracePoint](https://kluter.github.io/TracePoint/) - Pinpoints where a photo was taken by drawing bearing lines to known landmarks. `Free` _Runs in your browser, photos are not uploaded._
 - [Wikimapia](https://wikimapia.org/) - Shows user labelled buildings and places. `Free`
@@ -288,6 +290,7 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 - [Behind the Name Random](https://www.behindthename.com/random/) - Generates realistic names by country and era. `Free`
 - [BrowserLeaks](https://browserleaks.com/) - Shows what your browser reveals about you. `Free`
 - [Cover Your Tracks](https://coveryourtracks.eff.org/) - Tests how unique and trackable your browser is. `Free`
+- [Dossier](https://github.com/ArgeliusLabs/Dossier) - Reports what a browser extension can see, where it sends data and who owns it. `Free` _Command line, needs Python._
 - [Fake Name Generator](https://www.fakenamegenerator.com/) - Generates a full fake identity by country. `Free`
 - [Maildrop](https://maildrop.cc/) - Gives you a disposable inbox with no sign up. `Free`
 - [SimpleLogin](https://simplelogin.io/) - Creates email aliases that forward to your inbox. `Freemium`

@@ -1699,5 +1699,32 @@
     "price": "Free",
     "description": "Finds geotagged YouTube videos by location, topic or channel",
     "added": "2026-11-23"
+  },
+  {
+    "name": "Dossier",
+    "url": "https://github.com/ArgeliusLabs/Dossier",
+    "category": "Sock Puppets",
+    "price": "Free",
+    "description": "Reports what a browser extension can see, where it sends data and who owns it",
+    "note": "Command line, needs Python",
+    "added": "2026-12-07"
+  },
+  {
+    "name": "ShadowFinder",
+    "url": "https://github.com/bellingcat/ShadowFinder",
+    "category": "Geolocation",
+    "price": "Free",
+    "description": "Maps where a photo could have been taken from the length of a shadow",
+    "note": "Runs in Google Colab or Python",
+    "added": "2026-12-07"
+  },
+  {
+    "name": "THINKPOL",
+    "url": "https://think-pol.com/",
+    "category": "Social Media",
+    "price": "Freemium",
+    "description": "Searches Reddit, forum and community posts, including deleted ones",
+    "note": "Free account gets 10 credits a month",
+    "added": "2026-12-07"
   }
 ]
