@@ -1,10 +1,10 @@
 # OSINT Tools: a link-checked directory
 
-A hand-maintained list of 218 open-source intelligence (OSINT) tools, sorted by task and labelled by price. Every link is checked by hand.
+A hand-maintained list of 221 open-source intelligence (OSINT) tools, sorted by task and labelled by price. Every link is checked by hand.
 
 **Searchable version, with "start with what you have" filters:** https://osintresourcecenter.com
 
-Last reviewed: 2026-12-07
+Last reviewed: 2026-12-14
 
 ## How this list is maintained
 
@@ -19,15 +19,15 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 
 ## Contents
 
-- [People Search](#people-search) (14)
+- [People Search](#people-search) (15)
 - [Username](#username) (7)
 - [Email](#email) (9)
 - [Phone](#phone) (9)
 - [Social Media](#social-media) (14)
 - [Search Engines](#search-engines) (13)
-- [Domain & Website](#domain--website) (17)
+- [Domain & Website](#domain--website) (18)
 - [Network & IP](#network--ip) (14)
-- [Business](#business) (14)
+- [Business](#business) (15)
 - [Images & Video](#images--video) (9)
 - [Geolocation](#geolocation) (24)
 - [Transport](#transport) (8)
@@ -49,6 +49,7 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 - [Find a Grave](https://www.findagrave.com/) - Finds burial records, obituaries and family links. `Free`
 - [IDCrawl](https://www.idcrawl.com/) - Searches a name across social sites and people finders. `Free`
 - [Infobel](https://www.infobel.com/) - Searches phone directories in 200+ countries. `Free`
+- [ISD State Courts Guide](https://start.me/p/5k4y0M/isd-state-courts-guide) - Links to US state court search portals and police news. `Free` _US courts only._
 - [Radaris](https://radaris.com/) - Builds US background profiles from public records. `Freemium` _US records only._
 - [SSN Decoder](https://stevemorse.org/ssn/ssn.html) - Shows which state and year issued an SSN. `Free` _Only valid for SSNs issued before 2011._
 - [That's Them](https://thatsthem.com) - Searches US people by name, email, phone, or IP. `Freemium` _US records only._
@@ -136,6 +137,7 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 - [Osmedeus](https://github.com/j3ssie/osmedeus) - Automates reconnaissance workflows against a target. `Free` _Command line._
 - [PublicWWW](https://publicwww.com/) - Searches website source code for any snippet. `Freemium`
 - [SecurityTrails](https://securitytrails.com/) - Shows historical DNS and WHOIS for domains. `Freemium` _API also available._
+- [URLDater](https://urldater.app/) - Estimates a website's age from domain, SSL and image dates. `Free`
 - [urlscan.io](https://urlscan.io/) - Scans a URL and records what it loads. `Freemium`
 - [ViewDNS.info](https://viewdns.info/) - Runs reverse IP, reverse WHOIS and DNS history lookups. `Freemium`
 - [VirusTotal](https://www.virustotal.com/) - Scans files, URLs and domains and shows relations. `Freemium`
@@ -171,6 +173,7 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 - [Information Laundromat](https://informationlaundromat.com/) - Finds sites sharing content or infrastructure. `Free`
 - [LittleSis](https://littlesis.org/) - Maps ties between powerful people and organizations. `Free`
 - [Nonprofit Explorer](https://projects.propublica.org/nonprofits/) - Searches US nonprofit tax filings and pay. `Free` _US records only._
+- [OpenCheck](https://opencheck.world/) - Maps who owns a company and flags sanctions links. `Free`
 - [OpenCorporates](https://opencorporates.com/) - Searches 200M+ companies and their officers worldwide. `Freemium`
 - [OpenSanctions](https://www.opensanctions.org/) - Checks people and companies against sanctions and PEP lists. `Freemium`
 - [OpenSecrets](https://www.opensecrets.org/) - Tracks US political donations and lobbying. `Free` _US records only._
