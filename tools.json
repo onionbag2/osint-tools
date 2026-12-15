@@ -1726,5 +1726,30 @@
     "description": "Searches Reddit, forum and community posts, including deleted ones",
     "note": "Free account gets 10 credits a month",
     "added": "2026-12-07"
+  },
+  {
+    "name": "URLDater",
+    "url": "https://urldater.app/",
+    "category": "Domain & Website",
+    "price": "Free",
+    "description": "Estimates a website's age from domain, SSL and image dates",
+    "added": "2026-12-14"
+  },
+  {
+    "name": "OpenCheck",
+    "url": "https://opencheck.world/",
+    "category": "Business",
+    "price": "Free",
+    "description": "Maps who owns a company and flags sanctions links",
+    "added": "2026-12-14"
+  },
+  {
+    "name": "ISD State Courts Guide",
+    "url": "https://start.me/p/5k4y0M/isd-state-courts-guide",
+    "category": "People Search",
+    "price": "Free",
+    "description": "Links to US state court search portals and police news",
+    "note": "US courts only",
+    "added": "2026-12-14"
   }
 ]
