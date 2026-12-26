@@ -1,10 +1,10 @@
 # OSINT Tools: a link-checked directory
 
-A hand-maintained list of 221 open-source intelligence (OSINT) tools, sorted by task and labelled by price. Every link is checked by hand.
+A hand-maintained list of 222 open-source intelligence (OSINT) tools, sorted by task and labelled by price. Every link is checked by hand.
 
 **Searchable version, with "start with what you have" filters:** https://osintresourcecenter.com
 
-Last reviewed: 2026-12-14
+Last reviewed: 2026-12-25
 
 ## How this list is maintained
 
@@ -29,7 +29,7 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 - [Network & IP](#network--ip) (14)
 - [Business](#business) (15)
 - [Images & Video](#images--video) (9)
-- [Geolocation](#geolocation) (24)
+- [Geolocation](#geolocation) (25)
 - [Transport](#transport) (8)
 - [Crypto](#crypto) (7)
 - [Breaches & Leaks](#breaches--leaks) (10)
@@ -204,6 +204,7 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 - [Liveuamap](https://liveuamap.com/) - Maps conflict and news events as they are reported. `Freemium`
 - [Mapillary](https://www.mapillary.com/app/) - Shows crowdsourced street level photos where Google has none. `Free`
 - [MapQuest](https://www.mapquest.com/) - Maps addresses and routes. `Free`
+- [Monitor the Situation](https://monitor-the-situation.com/) - Maps breaking news, conflicts, disasters, military aircraft and ships on one live world map. `Freemium` _Events are placed by AI without human review, so check the linked sources._
 - [NASA EONET](https://eonet.gsfc.nasa.gov/) - Tracks natural events like fires and storms. `Free`
 - [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/map/) - Maps active fires from satellites in near real time. `Free`
 - [OpenAthena (Theta)](https://theta.limited/) - Calculates ground coordinates from drone imagery. `Free`
