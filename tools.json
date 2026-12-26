@@ -1751,5 +1751,14 @@
     "description": "Links to US state court search portals and police news",
     "note": "US courts only",
     "added": "2026-12-14"
+  },
+  {
+    "name": "Monitor the Situation",
+    "url": "https://monitor-the-situation.com/",
+    "category": "Geolocation",
+    "price": "Freemium",
+    "description": "Maps breaking news, conflicts, disasters, military aircraft and ships on one live world map",
+    "note": "Events are placed by AI without human review, so check the linked sources",
+    "added": "2026-12-25"
   }
 ]
