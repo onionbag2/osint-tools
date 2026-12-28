@@ -1760,5 +1760,14 @@
     "description": "Maps breaking news, conflicts, disasters, military aircraft and ships on one live world map",
     "note": "Events are placed by AI without human review, so check the linked sources",
     "added": "2026-12-25"
+  },
+  {
+    "name": "Chronos",
+    "url": "https://github.com/Toolbloxindex/Chronos-OSINT",
+    "category": "Images & Video",
+    "price": "Free",
+    "description": "Estimates when a recording was made from power grid hum or light flicker",
+    "note": "Runs locally, needs Python and FFmpeg",
+    "added": "2026-12-28"
   }
 ]
