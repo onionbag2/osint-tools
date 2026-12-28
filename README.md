@@ -1,10 +1,10 @@
 # OSINT Tools: a link-checked directory
 
-A hand-maintained list of 222 open-source intelligence (OSINT) tools, sorted by task and labelled by price. Every link is checked by hand.
+A hand-maintained list of 223 open-source intelligence (OSINT) tools, sorted by task and labelled by price. Every link is checked by hand.
 
 **Searchable version, with "start with what you have" filters:** https://osintresourcecenter.com
 
-Last reviewed: 2026-12-25
+Last reviewed: 2026-12-28
 
 ## How this list is maintained
 
@@ -28,7 +28,7 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 - [Domain & Website](#domain--website) (18)
 - [Network & IP](#network--ip) (14)
 - [Business](#business) (15)
-- [Images & Video](#images--video) (9)
+- [Images & Video](#images--video) (10)
 - [Geolocation](#geolocation) (25)
 - [Transport](#transport) (8)
 - [Crypto](#crypto) (7)
@@ -182,6 +182,7 @@ The same data is in [`tools.json`](tools.json) if you want to build on it.
 
 ## Images & Video
 
+- [Chronos](https://github.com/Toolbloxindex/Chronos-OSINT) - Estimates when a recording was made from power grid hum or light flicker. `Free` _Runs locally, needs Python and FFmpeg._
 - [ExifTool](https://exiftool.org/) - Reads and removes metadata from files. `Free`
 - [Forensically](https://29a.ch/photo-forensics/) - Checks photos for cloning, edits and hidden metadata. `Free`
 - [FotoForensics](https://fotoforensics.com/) - Spots edited areas in a photo with error level analysis. `Free`
